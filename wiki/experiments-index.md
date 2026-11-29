@@ -2,7 +2,7 @@
 
 > Back to [[index]]
 
-**1244 experiments** synthesized from the [[yolo-projects]] Phase 4 YouTube research pipeline, covering AI/dev content from 10 tracked channels.
+**1245 experiments** synthesized from the [[yolo-projects]] Phase 4 YouTube research pipeline, covering AI/dev content from 10 tracked channels.
 
 This page is regenerated automatically by `scripts/ingest-yolo-phase4.py` on every sync. See [[yolo-phase4-integration]] for the full flow.
 
@@ -12,7 +12,7 @@ This page is regenerated automatically by `scripts/ingest-yolo-phase4.py` on eve
 
 | Status | Count |
 |---|---|
-| `backlog` | 686 |
+| `backlog` | 687 |
 | `discarded` | 348 |
 | `adopted` | 90 |
 | `deferred` | 56 |
@@ -24,7 +24,7 @@ This page is regenerated automatically by `scripts/ingest-yolo-phase4.py` on eve
 
 | Verdict | Count |
 |---|---|
-| `(none)` | 758 |
+| `(none)` | 759 |
 | `discard` | 358 |
 | `adopt` | 128 |
 
@@ -32,7 +32,7 @@ This page is regenerated automatically by `scripts/ingest-yolo-phase4.py` on eve
 
 | Channel | Experiments |
 |---|---|
-| @aie | 577 |
+| @aie | 578 |
 | @nh | 171 |
 | @nb | 161 |
 | @mlops | 75 |
@@ -65,6 +65,7 @@ Ordered by published date, most recent first.
 
 | Date | Title | Channel | Verdict |
 |---|---|---|---|
+| 2026-11-26 | [[experiments/aie-2026-11-26-implicit-state-machines-audit|Prompt an agent to find implicit state machines in the Flutter calendar app]] | @aie | `-` |
 | 2026-11-24 | [[experiments/az-2026-11-24-halogen-engine-strix-halo|Compare the Halogen engine with llama.cpp Vulkan on the Strix Halo box]] | @az | `-` |
 | 2026-11-22 | [[experiments/pl-2026-11-22-openspec-delta-specs-calendar|Trial OpenSpec delta specs on the Flutter calendar app]] | @pl | `-` |
 | 2026-11-22 | [[experiments/nh-2026-11-22-cache-warmth-ops-session|Add a cache-warmth status bar to the always-on ops Claude Code session]] | @nh | `-` |
