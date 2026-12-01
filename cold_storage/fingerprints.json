@@ -3824,6 +3824,11 @@
     "slug": "ls-2026-11-04-vault-mcp-endpoint",
     "synced_at": "2026-11-08T01:06:01.632184+00:00"
   },
+  "phase4:ls-2026-11-25-human-folder-lint-enforced-readable-layer": {
+    "hash": "500aed81857efaee4e2745d2b39c54ff3085e3c2d75a9a82a5670b4b590d2be9",
+    "slug": "ls-2026-11-25-human-folder-lint-enforced-readable-layer",
+    "synced_at": "2026-12-01T10:24:18.799991+00:00"
+  },
   "phase4:mk-2026-04-16-replace-openclaw-hermes-claude-code": {
     "hash": "e68a56d4494f545c78cb9de703346b0f91f4f971647a67c4ea64b76f6e6ef7a9",
     "slug": "mk-2026-04-16-replace-openclaw-hermes-claude-code",
