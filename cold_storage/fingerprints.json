@@ -3134,6 +3134,11 @@
     "slug": "az-2026-11-24-halogen-engine-strix-halo",
     "synced_at": "2026-11-26T03:57:29.910651+00:00"
   },
+  "phase4:az-2026-11-28-tokens-per-joule-strix-halo": {
+    "hash": "b8db1ab9b4ae6c82f0775f6870e2a39c4690c6ebf6486bc41a4c6267b840e797",
+    "slug": "az-2026-11-28-tokens-per-joule-strix-halo",
+    "synced_at": "2026-12-02T17:14:38.054228+00:00"
+  },
   "phase4:cm-2026-10-15-ai-content-engine-signal-filter": {
     "hash": "9ec741dbecd1c7cb2b520949901b728674a006c48bc5e04ac9d6c64db9f3aea0",
     "slug": "cm-2026-10-15-ai-content-engine-signal-filter",
@@ -3183,6 +3188,11 @@
     "hash": "5df17087eadd21f709cc4c3fbc70cd0ff589be14579e192df8518493bef4d05a",
     "slug": "cm-2026-11-19-edit-video-skill-ghosts-footage",
     "synced_at": "2026-11-21T02:58:38.261763+00:00"
+  },
+  "phase4:cm-2026-11-30-weakened-assertion-audit": {
+    "hash": "2755bed48f8ee5c30d499b2b1de96849c5342a330d079f0494a583a874917cc8",
+    "slug": "cm-2026-11-30-weakened-assertion-audit",
+    "synced_at": "2026-12-02T17:14:38.054423+00:00"
   },
   "phase4:dc-2026-10-16-specialized-inference-engine-per-gpu-model": {
     "hash": "9a049f104c2d7031cb33a19654b5d995db8668874d2ae407f463a8f3fa28b381",

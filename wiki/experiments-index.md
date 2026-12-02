@@ -2,7 +2,7 @@
 
 > Back to [[index]]
 
-**1246 experiments** synthesized from the [[yolo-projects]] Phase 4 YouTube research pipeline, covering AI/dev content from 10 tracked channels.
+**1248 experiments** synthesized from the [[yolo-projects]] Phase 4 YouTube research pipeline, covering AI/dev content from 10 tracked channels.
 
 This page is regenerated automatically by `scripts/ingest-yolo-phase4.py` on every sync. See [[yolo-phase4-integration]] for the full flow.
 
@@ -12,7 +12,7 @@ This page is regenerated automatically by `scripts/ingest-yolo-phase4.py` on eve
 
 | Status | Count |
 |---|---|
-| `backlog` | 688 |
+| `backlog` | 690 |
 | `discarded` | 348 |
 | `adopted` | 90 |
 | `deferred` | 56 |
@@ -24,7 +24,7 @@ This page is regenerated automatically by `scripts/ingest-yolo-phase4.py` on eve
 
 | Verdict | Count |
 |---|---|
-| `(none)` | 760 |
+| `(none)` | 762 |
 | `discard` | 358 |
 | `adopt` | 128 |
 
@@ -41,10 +41,10 @@ This page is regenerated automatically by `scripts/ingest-yolo-phase4.py` on eve
 | @eh | 30 |
 | @aij | 21 |
 | @st | 14 |
+| @cm | 11 |
 | @ail | 11 |
-| @cm | 10 |
+| @az | 8 |
 | @ls | 7 |
-| @az | 7 |
 | @up | 6 |
 | @idd | 5 |
 | @lc | 5 |
@@ -65,6 +65,8 @@ Ordered by published date, most recent first.
 
 | Date | Title | Channel | Verdict |
 |---|---|---|---|
+| 2026-11-30 | [[experiments/cm-2026-11-30-weakened-assertion-audit|Add a weakened-assertion diff check to agent test edits on PDF to CSV]] | @cm | `-` |
+| 2026-11-28 | [[experiments/az-2026-11-28-tokens-per-joule-strix-halo|Measure tokens per joule across quantizations on the Strix Halo box]] | @az | `-` |
 | 2026-11-26 | [[experiments/aie-2026-11-26-implicit-state-machines-audit|Prompt an agent to find implicit state machines in the Flutter calendar app]] | @aie | `-` |
 | 2026-11-25 | [[experiments/ls-2026-11-25-human-folder-lint-enforced-readable-layer|Trial a lint-enforced /human folder for hand-tweakable logic]] | @ls | `-` |
 | 2026-11-24 | [[experiments/az-2026-11-24-halogen-engine-strix-halo|Compare the Halogen engine with llama.cpp Vulkan on the Strix Halo box]] | @az | `-` |
