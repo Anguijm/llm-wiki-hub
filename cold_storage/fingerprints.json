@@ -6204,6 +6204,11 @@
     "slug": "pl-2026-11-22-openspec-delta-specs-calendar",
     "synced_at": "2026-11-28T03:43:00.504496+00:00"
   },
+  "phase4:pl-2026-12-02-dependency-graph-wave-breakdown": {
+    "hash": "07c03c58425262adef16063b52282a19591b7e0288d4a86bf4c309188a3a0377",
+    "slug": "pl-2026-12-02-dependency-graph-wave-breakdown",
+    "synced_at": "2026-12-03T21:20:22.038339+00:00"
+  },
   "phase4:st-2026-04-05-skill-creator-meta-agent": {
     "hash": "3293807219ccb827a80dd2e3253dc7dcf9469b2baf01432271a1abf46fe140ac",
     "slug": "st-2026-04-05-skill-creator-meta-agent",
