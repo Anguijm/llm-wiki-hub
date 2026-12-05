@@ -2,7 +2,7 @@
 
 > Back to [[index]]
 
-**1249 experiments** synthesized from the [[yolo-projects]] Phase 4 YouTube research pipeline, covering AI/dev content from 10 tracked channels.
+**1250 experiments** synthesized from the [[yolo-projects]] Phase 4 YouTube research pipeline, covering AI/dev content from 10 tracked channels.
 
 This page is regenerated automatically by `scripts/ingest-yolo-phase4.py` on every sync. See [[yolo-phase4-integration]] for the full flow.
 
@@ -12,7 +12,7 @@ This page is regenerated automatically by `scripts/ingest-yolo-phase4.py` on eve
 
 | Status | Count |
 |---|---|
-| `backlog` | 691 |
+| `backlog` | 692 |
 | `discarded` | 348 |
 | `adopted` | 90 |
 | `deferred` | 56 |
@@ -24,7 +24,7 @@ This page is regenerated automatically by `scripts/ingest-yolo-phase4.py` on eve
 
 | Verdict | Count |
 |---|---|
-| `(none)` | 763 |
+| `(none)` | 764 |
 | `discard` | 358 |
 | `adopt` | 128 |
 
@@ -49,8 +49,8 @@ This page is regenerated automatically by `scripts/ingest-yolo-phase4.py` on eve
 | @pl | 6 |
 | @idd | 5 |
 | @lc | 5 |
+| @pa | 4 |
 | @dc | 4 |
-| @pa | 3 |
 | @fs | 2 |
 | @joem | 2 |
 | @tmp | 1 |
@@ -65,6 +65,7 @@ Ordered by published date, most recent first.
 
 | Date | Title | Channel | Verdict |
 |---|---|---|---|
+| 2026-12-04 | [[experiments/pa-2026-12-04-clay-image-trellis-input|Feed a gray clay image to TRELLIS in mini-forge and compare meshes]] | @pa | `-` |
 | 2026-12-02 | [[experiments/pl-2026-12-02-dependency-graph-wave-breakdown|Break one Flutter calendar feature into a wave-based dependency graph]] | @pl | `-` |
 | 2026-11-30 | [[experiments/cm-2026-11-30-weakened-assertion-audit|Add a weakened-assertion diff check to agent test edits on PDF to CSV]] | @cm | `-` |
 | 2026-11-28 | [[experiments/az-2026-11-28-tokens-per-joule-strix-halo|Measure tokens per joule across quantizations on the Strix Halo box]] | @az | `-` |
