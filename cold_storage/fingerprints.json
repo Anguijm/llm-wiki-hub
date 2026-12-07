@@ -1,8 +1,18 @@
 {
+  "https://youtube.com/watch?v=45-qbcAeUbM": {
+    "channel": "david-ondrej",
+    "fetched_at": "2026-12-07T02:32:06.512083+00:00",
+    "video_id": "45-qbcAeUbM"
+  },
   "https://youtube.com/watch?v=S2Gv1leaIcE": {
     "channel": "unprompted",
     "fetched_at": "2026-08-12T22:01:34.459396+00:00",
     "video_id": "S2Gv1leaIcE"
+  },
+  "https://youtube.com/watch?v=UmZytjgs2eo": {
+    "channel": "shaw-talebi",
+    "fetched_at": "2026-12-07T02:32:46.301969+00:00",
+    "video_id": "UmZytjgs2eo"
   },
   "https://youtube.com/watch?v=XNQBCRcwXV4": {
     "channel": "nate-herk-ai-automation",
