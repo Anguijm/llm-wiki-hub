@@ -3789,6 +3789,11 @@
     "slug": "joem-2026-11-11-mirage-wasm-ocr-pdf-to-csv",
     "synced_at": "2026-11-12T02:41:56.578821+00:00"
   },
+  "phase4:joem-2026-12-06-openui-roadtripper-trip-planner": {
+    "hash": "59a57c81f44f22d008adab1c5e9ad1f8784bf529bfe75061aac1474a7624e758",
+    "slug": "joem-2026-12-06-openui-roadtripper-trip-planner",
+    "synced_at": "2026-12-08T07:25:15.517861+00:00"
+  },
   "phase4:lc-2026-10-15-stripe-kai-deep-agents": {
     "hash": "22054a1fbe0492b0fe5c61e2402f551e5cb34b867e4cd9236f40cd94eb7a1b48",
     "slug": "lc-2026-10-15-stripe-kai-deep-agents",
