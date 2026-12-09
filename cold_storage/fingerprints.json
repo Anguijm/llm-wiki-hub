@@ -3109,6 +3109,11 @@
     "slug": "ail-2026-11-09-only-cli-web-token-cut",
     "synced_at": "2026-11-13T02:24:24.845084+00:00"
   },
+  "phase4:ail-2026-12-06-planted-bug-check-validation": {
+    "hash": "589136641be2bd38c266cec065bb16216577b4f71c4a4673c08cdd1e307688d1",
+    "slug": "ail-2026-12-06-planted-bug-check-validation",
+    "synced_at": "2026-12-09T06:27:00.233760+00:00"
+  },
   "phase4:az-2026-10-15-kv-cache-agents-lmcache": {
     "hash": "fb82757f9104e5e9768e288d78b2bf4f8622cabdd8bf60921523cf30f444c913",
     "slug": "az-2026-10-15-kv-cache-agents-lmcache",
