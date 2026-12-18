@@ -4,6 +4,11 @@
     "fetched_at": "2026-12-07T02:32:06.512083+00:00",
     "video_id": "45-qbcAeUbM"
   },
+  "https://youtube.com/watch?v=O67zF2RvSPA": {
+    "channel": "unprompted",
+    "fetched_at": "2026-12-18T00:32:53.566425+00:00",
+    "video_id": "O67zF2RvSPA"
+  },
   "https://youtube.com/watch?v=S2Gv1leaIcE": {
     "channel": "unprompted",
     "fetched_at": "2026-08-12T22:01:34.459396+00:00",
@@ -23,6 +28,11 @@
     "channel": "shaw-talebi",
     "fetched_at": "2026-11-23T01:42:03.008158+00:00",
     "video_id": "Ypa4E_ePUvI"
+  },
+  "https://youtube.com/watch?v=dV02jWtEzIM": {
+    "channel": "unprompted",
+    "fetched_at": "2026-12-18T00:32:56.101072+00:00",
+    "video_id": "dV02jWtEzIM"
   },
   "https://youtube.com/watch?v=hlZ0nJwDGOE": {
     "channel": "david-ondrej",
